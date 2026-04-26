@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meezan City Sahiwal | Premium Housing Scheme</title>
+    <meta name="description" content="Meezan City Sahiwal - A premium housing scheme offering 3, 4, and 5 Marla residential plots with modern amenities. Gated community with 24/7 security.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Noto+Sans+Arabic:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <div class="logo">
+                <div class="logo-text">
+                    <span class="urdu">میزان سٹی</span>
+                    <span class="en">MEEZAN CITY</span>
+                </div>
+            </div>
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#amenities">Amenities</a></li>
+                    <li><a href="#plots">Plot Sizes</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-cta">
+                <a href="https://wa.me/923066958777" class="btn btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i> 0306 6958777
+                </a>
+            </div>
+            <button class="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#amenities">Amenities</a></li>
+            <li><a href="#plots">Plot Sizes</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="https://wa.me/923066958777" class="btn btn-whatsapp">WhatsApp Now</a></li>
+        </ul>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-bg">
+                <!-- Using a fallback background color until entrance.jpg is provided -->
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="container hero-content">
+                <h2 class="urdu-fade">میزان سٹی ہاؤسنگ سکیم</h2>
+                <h1 class="gsap-hero">Luxury Living in the <br><span class="accent">Heart of Sahiwal</span></h1>
+                <p class="gsap-hero">A modern gated community offering premium 3, 4, and 5 Marla residential plots with world-class amenities and 24/7 security.</p>
+                <div class="hero-btns gsap-hero">
+                    <a href="#plots" class="btn btn-primary">View Payment Plan</a>
+                    <a href="https://www.facebook.com/meezancityswl/" target="_blank" class="btn btn-secondary">Follow Us on Facebook</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats">
+            <div class="container stats-grid">
+                <div class="stat-item gsap-reveal">
+                    <h3>24/7</h3>
+                    <p>Security Surveillance</p>
+                </div>
+                <div class="stat-item gsap-reveal">
+                    <h3>100%</h3>
+                    <p>Gated Community</p>
+                </div>
+                <div class="stat-item gsap-reveal">
+                    <h3>40+</h3>
+                    <p>Feet Main Boulevard</p>
+                </div>
+                <div class="stat-item gsap-reveal">
+                    <h3>5★</h3>
+                    <p>Community Ratings</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container about-container">
+                <div class="about-text gsap-reveal">
+                    <span class="sub-title">Why Choose Us</span>
+                    <h2>A Legacy of <span class="accent">Trust & Quality</span></h2>
+                    <p>Meezan City Sahiwal is more than just a housing scheme; it's a vision of modern living. Located at 87-A/6-R, Chubaray Wala, Madhali Road, we provide a peaceful environment with all the facilities your family needs.</p>
+                    <ul class="about-list">
+                        <li><i class="fas fa-check-circle"></i> Prime Location near City Center</li>
+                        <li><i class="fas fa-check-circle"></i> State-of-the-art Infrastructure</li>
+                        <li><i class="fas fa-check-circle"></i> High ROI for Investors</li>
+                        <li><i class="fas fa-check-circle"></i> Transparent Legal Status</li>
+                    </ul>
+                </div>
+                <div class="about-image gsap-reveal">
+                    <div class="image-stack">
+                        <img src="assets/images/five_marla_house.png" alt="Modern House" class="img-1">
+                        <div class="experience-badge">
+                            <span>10+</span>
+                            <p>Years of Trust</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Amenities Section -->
+        <section id="amenities" class="amenities">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="sub-title">World Class Features</span>
+                    <h2>Modern <span class="accent">Amenities</span></h2>
+                </div>
+                <div class="amenities-grid">
+                    <div class="amenity-card gsap-reveal">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Gated Community</h3>
+                        <p>Secured with a grand entrance gate and 24/7 security guards.</p>
+                    </div>
+                    <div class="amenity-card gsap-reveal">
+                        <i class="fas fa-road"></i>
+                        <h3>Wide Roads</h3>
+                        <p>Beautifully paved wide roads with street lights and greenery.</p>
+                    </div>
+                    <div class="amenity-card gsap-reveal">
+                        <i class="fas fa-tree"></i>
+                        <h3>Lush Green Parks</h3>
+                        <p>Dedicated parks and playgrounds for your kids and family relaxation.</p>
+                    </div>
+                    <div class="amenity-card gsap-reveal">
+                        <i class="fas fa-mosque"></i>
+                        <h3>Grand Mosque</h3>
+                        <p>A beautiful architectural landmark for religious gatherings.</p>
+                    </div>
+                    <div class="amenity-card gsap-reveal">
+                        <i class="fas fa-plug"></i>
+                        <h3>Electricity & Water</h3>
+                        <p>Uninterrupted supply of clean water and electricity backup.</p>
+                    </div>
+                    <div class="amenity-card gsap-reveal">
+                        <i class="fas fa-shopping-cart"></i>
+                        <h3>Commercial Area</h3>
+                        <p>Dedicated markets for all your daily needs within walking distance.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Plot Showcase -->
+        <section id="plots" class="plots">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="sub-title">Your Future Home</span>
+                    <h2>Available <span class="accent">Plot Sizes</span></h2>
+                </div>
+                <div class="plots-grid">
+                    <div class="plot-card gsap-reveal">
+                        <div class="plot-img">
+                            <img src="assets/images/five_marla_house.png" alt="3 Marla Plot">
+                            <span class="tag">Most Affordable</span>
+                        </div>
+                        <div class="plot-info">
+                            <h3>3 Marla Residential</h3>
+                            <p>Perfect for small families looking for a modern start.</p>
+                            <ul class="plot-details">
+                                <li><i class="fas fa-ruler-combined"></i> 25 x 30 Dimensions</li>
+                                <li><i class="fas fa-coins"></i> Easy Installments</li>
+                            </ul>
+                            <a href="https://wa.me/923066958777?text=Interested in 3 Marla Plot" class="btn btn-outline">Inquire Price</a>
+                        </div>
+                    </div>
+                    <div class="plot-card gsap-reveal featured">
+                        <div class="plot-img">
+                            <img src="assets/images/ten_marla_house.png" alt="4 Marla Plot">
+                            <span class="tag">Popular Choice</span>
+                        </div>
+                        <div class="plot-info">
+                            <h3>4 Marla Residential</h3>
+                            <p>Spacious enough for a comfortable luxury lifestyle.</p>
+                            <ul class="plot-details">
+                                <li><i class="fas fa-ruler-combined"></i> 30 x 35 Dimensions</li>
+                                <li><i class="fas fa-coins"></i> Flexible Payment Plan</li>
+                            </ul>
+                            <a href="https://wa.me/923066958777?text=Interested in 4 Marla Plot" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                    <div class="plot-card gsap-reveal">
+                        <div class="plot-img">
+                            <img src="assets/images/one_kanal_house.png" alt="5 Marla Plot">
+                            <span class="tag">Luxury Living</span>
+                        </div>
+                        <div class="plot-info">
+                            <h3>5 Marla Residential</h3>
+                            <p>Premium plots facing the park and main boulevard.</p>
+                            <ul class="plot-details">
+                                <li><i class="fas fa-ruler-combined"></i> 35 x 40 Dimensions</li>
+                                <li><i class="fas fa-coins"></i> Prime Location</li>
+                            </ul>
+                            <a href="https://wa.me/923066958777?text=Interested in 5 Marla Plot" class="btn btn-outline">Inquire Price</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews Section -->
+        <section class="reviews">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="sub-title">Testimonials</span>
+                    <h2>What People <span class="accent">Say About Us</span></h2>
+                </div>
+                <div class="reviews-slider gsap-reveal">
+                    <div class="review-card">
+                        <div class="rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p>"Best housing scheme in Sahiwal. The location is perfect and the environment is very peaceful. Highly recommended for families."</p>
+                        <div class="reviewer">
+                            <div class="rev-info">
+                                <h4>Muhammad Ali</h4>
+                                <span>Verified Investor</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p>"Transparent dealings and very professional staff. They delivered what they promised. The wide roads are amazing."</p>
+                        <div class="reviewer">
+                            <div class="rev-info">
+                                <h4>Ahmed Raza</h4>
+                                <span>Home Owner</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-4">
+                    <a href="https://www.google.com/search?q=Meezan+City+Sahiwal+Reviews" target="_blank" class="btn btn-link">View All Google Reviews <i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container contact-container">
+                <div class="contact-info gsap-reveal">
+                    <h2>Get in <span class="accent">Touch</span></h2>
+                    <p>Have questions about bookings or site visits? Our team is ready to assist you.</p>
+                    <div class="info-list">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Our Address</h4>
+                                <p>87-A/6-R, Chubaray Wala, Madhali Road, Sahiwal, 57000</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h4>Call / WhatsApp</h4>
+                                <p>0306 6958777</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fab fa-facebook"></i>
+                            <div>
+                                <h4>Follow Us</h4>
+                                <p><a href="https://www.facebook.com/meezancityswl/">Meezan City Sahiwal</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form gsap-reveal">
+                    <form id="leadForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Your Phone Number" required>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="" disabled selected>Interested In</option>
+                                <option value="3 Marla">3 Marla Plot</option>
+                                <option value="4 Marla">4 Marla Plot</option>
+                                <option value="5 Marla">5 Marla Plot</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Message" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="logo-text">
+                        <span class="urdu" style="color: var(--primary); font-size: 1.5rem; font-weight: 700;">میزان سٹی</span>
+                        <span class="en" style="color: var(--text-muted); font-size: 0.8rem; letter-spacing: 2px; font-weight: 800; display: block;">MEEZAN CITY</span>
+                    </div>
+                    <p>Providing premium residential opportunities in Sahiwal since 2014. Join the Meezan City family today.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#amenities">Amenities</a></li>
+                        <li><a href="#plots">Payment Plan</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Connect With Us</h4>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/meezancityswl/"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom text-center">
+                <p>&copy; 2026 Meezan City Sahiwal. All Rights Reserved. Designed for Excellence.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/923066958777" class="whatsapp-float pulse" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="main.js"></script>
+</body>
+</html>
